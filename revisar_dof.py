@@ -69,7 +69,7 @@ def nombre_organismo(nombre):
 
 def enlace(nota):
     dia, mes, anio = nota["fecha"].split("-")
-    return (f"https://www.dof.gob.mx/nota_detalle.php?codigo={nota['codNota']}"
+    return (f"https://dof.gob.mx/nota_detalle.php?codigo={nota['codNota']}"
             f"&fecha={dia}/{mes}/{anio}")
 
 
