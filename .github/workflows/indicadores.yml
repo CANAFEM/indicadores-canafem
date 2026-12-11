@@ -2,8 +2,8 @@ name: Actualizar indicadores
 
 on:
   schedule:
-    - cron: "15,45 12-14 * * 1-5"
-    - cron: "15 15 * * 1-5"
+    - cron: "7,17,27,37,47,57 11-14 * * 1-5"
+    - cron: "7,17 15 * * 1-5"
   workflow_dispatch:
 
 permissions:
