@@ -91,7 +91,10 @@ def main():
         valores.setdefault(codigo, valor)
     faltantes = [nombre for codigo, nombre in TIPOS.items() if not valores.get(codigo)]
     if faltantes:
-        sys.exit("Faltan indicadores: " + ", ".join(faltantes))
+        if ahora.hour >= HORA_LIMITE:
+            sys.exit("Faltan indicadores: " + ", ".join(faltantes))
+        print("Datos incompletos por ahora (faltan " + ", ".join(faltantes) + "); se volverá a intentar.")
+        return
     fecha = lista[0]["fecha"]
     dia, mes, anio = fecha.split("-")
     os.makedirs("imagenes", exist_ok=True)
