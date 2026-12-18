@@ -1,8 +1,6 @@
 name: Revisar notas del DOF
 
 on:
-  schedule:
-    - cron: "7 11 * * 5"
   workflow_dispatch:
 
 permissions:
